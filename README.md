@@ -1,5 +1,4 @@
-<<<<<<< HEAD
-=======
+
 # SkillSwap
 
 SkillSwap is a modern web application that enables users to exchange skills, collaborate, and learn from one another.  
